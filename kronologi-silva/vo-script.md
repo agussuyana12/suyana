@@ -1,8 +1,9 @@
 # Naskah VO: Kronologi Kasus Silva — Malang, November 2026
 
-Suara: direkam/di-generate sendiri oleh user di ElevenLabs (bahasa Indonesia, nada tenang dan hormat).
-Satu paragraf = satu klip = satu adegan (`assets/audio/vo1.mp3` … `vo11.mp3`), atau satu file utuh dengan jeda ±1 detik antar paragraf.
-Efek suara: `assets/audio/sfx-*.mp3`. Musik: tidak ada (opsional: piano lembut berlisensi).
+Suara: ElevenLabs "Zephlyn – Calm, Neutral and Measured", model eleven_multilingual_v2 (dibuat user), satu file utuh `assets/audio/vo.mp3` (215 dtk), mulai di detik 1,5 video.
+Waktu takarir: jeda VO diukur (silencedetect), kalimat dicocokkan ke naskah, kata dibagi menurut panjang huruf.
+Musik: `assets/audio/music.mp3` — digubah kode (piano, string, pad; Re minor → Fa mayor setelah letupan emas di 158,3 dtk), tanpa sampel pihak lain, bebas dipakai komersial.
+Efek suara: `assets/audio/sfx-*.mp3` — semuanya disintesis kode (jangkrik malam, whoosh, motor, detak jam, lampu padam, monitor, stempel, jeruji, kertas, letupan, pop, ding, lilin).
 Fakta per 30 November 2026; semua yang belum diputus pengadilan ditulis "diduga" / "menurut polisi".
 
 | # | Adegan | Naskah |
