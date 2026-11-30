@@ -778,6 +778,8 @@ function pasangSfxKata(){const P=window.AUDIO_PLAN.sfx,ts=kt('tersangka',6);
   P.push({at:+(kt('diajak',9)-.3).toFixed(2),src:'assets/audio/sfx-ding.mp3',vol:.22});
   P.push({at:+(kt('ketiga',10)+1.0).toFixed(2),src:'assets/audio/sfx-ding.mp3',vol:.2});
   ['pertama','kedua','ketiga','bahaya'].forEach(w=>P.push({at:+(kt(w,10)-.3).toFixed(2),src:'assets/audio/sfx-pop.mp3',vol:.18}));
+  const KECIL={'sfx-motor.mp3':.4,'sfx-letupan.mp3':.4,'sfx-lilin.mp3':.38,'sfx-stempel.mp3':.4,'sfx-whoosh.mp3':.42,'sfx-jeruji.mp3':.45};
+  P.forEach(e=>{const f=e.src.split('/').pop();e.vol=+(e.vol*(KECIL[f]||.5)).toFixed(3);});   // VO rekaman ±6 dB lebih pelan dari patokan: efek diturunkan
   P.sort((a,b)=>a.at-b.at);}
 pasangSfxKata();
 var SM=(function(){
