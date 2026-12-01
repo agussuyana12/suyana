@@ -1,0 +1,250 @@
+{
+ "duration": 78.68,
+ "phrases": [
+  {
+   "para": 0,
+   "label": "ANAK PERTAMA",
+   "text": "Jadi anak pertama itu ternyata…",
+   "start": 0.0,
+   "end": 3.306
+  },
+  {
+   "para": 0,
+   "label": "ANAK PERTAMA",
+   "text": "harus *dewasa* lebih cepat, ya?",
+   "start": 3.674,
+   "end": 5.061
+  },
+  {
+   "para": 1,
+   "label": "WAKTU KECIL",
+   "text": "Waktu *kecil*,",
+   "start": 5.769,
+   "end": 6.217
+  },
+  {
+   "para": 1,
+   "label": "WAKTU KECIL",
+   "text": "mainannya direbut adik…",
+   "start": 6.5,
+   "end": 9.055
+  },
+  {
+   "para": 1,
+   "label": "WAKTU KECIL",
+   "text": "dia *diam*.",
+   "start": 9.595,
+   "end": 10.137
+  },
+  {
+   "para": 1,
+   "label": "WAKTU KECIL",
+   "text": "Karena katanya…",
+   "start": 10.684,
+   "end": 11.688
+  },
+  {
+   "para": 1,
+   "label": "WAKTU KECIL",
+   "text": "\"Kamu kan *kakak*.\"",
+   "start": 12.0,
+   "end": 12.892
+  },
+  {
+   "para": 2,
+   "label": "WAKTU SEKOLAH",
+   "text": "Waktu *sekolah*,",
+   "start": 13.473,
+   "end": 14.918
+  },
+  {
+   "para": 2,
+   "label": "WAKTU SEKOLAH",
+   "text": "pulang paling *cepat*,",
+   "start": 15.245,
+   "end": 15.93
+  },
+  {
+   "para": 2,
+   "label": "WAKTU SEKOLAH",
+   "text": "jagain adik, bantu Ibu di *dapur*.",
+   "start": 16.394,
+   "end": 18.758
+  },
+  {
+   "para": 2,
+   "label": "WAKTU SEKOLAH",
+   "text": "Teman-temannya *main*…",
+   "start": 19.44,
+   "end": 20.396
+  },
+  {
+   "para": 2,
+   "label": "WAKTU SEKOLAH",
+   "text": "dia belajar *mengalah*.",
+   "start": 20.651,
+   "end": 22.207
+  },
+  {
+   "para": 3,
+   "label": "LULUS SMA",
+   "text": "Lulus SMA, dia ingin *kuliah* jauh.",
+   "start": 23.178,
+   "end": 25.966
+  },
+  {
+   "para": 3,
+   "label": "LULUS SMA",
+   "text": "Tapi dia lihat Ayah makin sering *lembur*…",
+   "start": 26.688,
+   "end": 28.733
+  },
+  {
+   "para": 3,
+   "label": "LULUS SMA",
+   "text": "lalu dia memilih *kerja*.",
+   "start": 29.589,
+   "end": 30.733
+  },
+  {
+   "para": 3,
+   "label": "LULUS SMA",
+   "text": "Supaya adiknya bisa *sekolah*.",
+   "start": 31.309,
+   "end": 32.573
+  },
+  {
+   "para": 4,
+   "label": "GAJI PERTAMA",
+   "text": "Gaji *pertama*,",
+   "start": 33.347,
+   "end": 33.821
+  },
+  {
+   "para": 4,
+   "label": "GAJI PERTAMA",
+   "text": "bukan buat sepatu *impiannya*,",
+   "start": 34.11,
+   "end": 36.463
+  },
+  {
+   "para": 4,
+   "label": "GAJI PERTAMA",
+   "text": "tapi buat uang semester *adiknya*.",
+   "start": 37.137,
+   "end": 39.174
+  },
+  {
+   "para": 5,
+   "label": "SEKARANG",
+   "text": "Sekarang, kalau ada masalah di rumah…",
+   "start": 39.991,
+   "end": 42.539
+  },
+  {
+   "para": 5,
+   "label": "SEKARANG",
+   "text": "semua mata *menoleh* ke dia.",
+   "start": 42.893,
+   "end": 44.328
+  },
+  {
+   "para": 5,
+   "label": "SEKARANG",
+   "text": "Tapi kalau dia yang *capek*…",
+   "start": 45.097,
+   "end": 46.241
+  },
+  {
+   "para": 5,
+   "label": "SEKARANG",
+   "text": "dia nggak tahu harus cerita ke *siapa*.",
+   "start": 46.817,
+   "end": 48.228
+  },
+  {
+   "para": 6,
+   "label": "PERNAHKAH KAMU BERPIKIR",
+   "text": "Pernahkah kamu *berpikir*…",
+   "start": 48.974,
+   "end": 50.887
+  },
+  {
+   "para": 6,
+   "label": "PERNAHKAH KAMU BERPIKIR",
+   "text": "siapa yang menjaga anak pertama,",
+   "start": 51.552,
+   "end": 53.256
+  },
+  {
+   "para": 6,
+   "label": "PERNAHKAH KAMU BERPIKIR",
+   "text": "saat dia sibuk menjaga *semua orang*?",
+   "start": 53.583,
+   "end": 55.357
+  },
+  {
+   "para": 7,
+   "label": "SEBAB BAGINYA",
+   "text": "Sebab baginya,",
+   "start": 56.358,
+   "end": 57.325
+  },
+  {
+   "para": 7,
+   "label": "SEBAB BAGINYA",
+   "text": "kuat itu bukan *pilihan*.",
+   "start": 57.641,
+   "end": 58.715
+  },
+  {
+   "para": 7,
+   "label": "SEBAB BAGINYA",
+   "text": "Kuat itu… satu-satunya *jalan*.",
+   "start": 59.449,
+   "end": 61.929
+  },
+  {
+   "para": 8,
+   "label": "KALAU DI RUMAHMU",
+   "text": "Jadi kalau di rumahmu ada *kakak* seperti itu…",
+   "start": 63.084,
+   "end": 65.558
+  },
+  {
+   "para": 8,
+   "label": "KALAU DI RUMAHMU",
+   "text": "sekali-sekali, gantian kamu yang bilang:",
+   "start": 66.093,
+   "end": 68.364
+  },
+  {
+   "para": 8,
+   "label": "KALAU DI RUMAHMU",
+   "text": "\"Kak, sekarang… biar *aku*.\"",
+   "start": 68.994,
+   "end": 71.301
+  },
+  {
+   "para": 9,
+   "label": "DAN BUAT KAMU",
+   "text": "Dan buat kamu, *anak pertama*…",
+   "start": 71.945,
+   "end": 74.194
+  },
+  {
+   "para": 9,
+   "label": "DAN BUAT KAMU",
+   "text": "makasih ya,",
+   "start": 75.072,
+   "end": 75.589
+  },
+  {
+   "para": 9,
+   "label": "DAN BUAT KAMU",
+   "text": "udah jadi *atap*… sebelum waktunya.",
+   "start": 76.031,
+   "end": 78.406
+  }
+ ]
+}
