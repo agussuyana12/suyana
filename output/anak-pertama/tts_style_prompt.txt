@@ -1,0 +1,10 @@
+Google AI Studio — Generate speech (Gemini TTS)
+Mode   : Single-speaker
+Suara  : Charon (alternatif: Algenib atau Iapetus)
+
+Instruksi gaya (tempel di kolom "Style instructions"):
+Bacakan dalam bahasa Indonesia sebagai narator pria dewasa yang hangat dan sedikit berat,
+seperti sedang bercerita pelan kepada teman dekat di malam hari. Tempo lambat dan tenang,
+emosional tapi tidak dibuat-buat dan tidak dramatis. Beri jeda yang jelas di setiap tanda
+"…" dan jeda lebih panjang di antara paragraf. Kalimat dalam tanda kutip diucapkan lebih
+lembut. Kalimat terakhir dibaca paling pelan dan hangat.
