@@ -666,6 +666,8 @@ window.AUDIO_PLAN={vo:[{at:.6,src:'assets/audio/vo.mp3',vol:1}],music:{src:'asse
   A(14.25,'telepon',.12);A(wt('camera')-.05,'klik',.2);A(17.45,'jam',.18);A(20.7,'kaset',.12);
   A(wt('file')-.1,'stempel',.25);A(wt('who')-.15,'sengat',.18);A(wt('customs')-.08,'fanfare',.2);
   A(38.72,'palang',.14);A(41.1,'bagasi',.2);A(wt('salutes')-.1,'peluit',.12);A(43.6,'cuci',.14);A(45.6,'bensin',.14);A(48.4,'dengkur',.16);
+  const KECIL={isi:.25,kilau:.3,klik:.3,palang:.25,peluit:.22,stempel:.3,salah:.4,pop:.4,whoosh:.4,mesin:.4,jam:.5,fanfare:.6};
+  P.forEach(e=>{const n=e.src.replace(/.*sfx-|\.mp3/g,'');e.vol=+(e.vol*(KECIL[n]||.5)).toFixed(3);});
   P.sort((x,y)=>x.at-y.at);})();
 var SM=(function(){
   var P=window.AUDIO_PLAN,T=window.OPENER.tl,on=false,last=0,noop=function(){};
